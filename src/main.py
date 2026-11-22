@@ -4,6 +4,6 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         self.send_response(200)
         self.end_headers()
-        self.wfile.write(b"Hello from dev-cluster via Cloud Deploy\n")
+        self.wfile.write(b"I love to watch cricket\n")
 
 HTTPServer(("", 8080), H).serve_forever()
