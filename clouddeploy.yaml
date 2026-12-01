@@ -13,6 +13,9 @@ metadata:
   name: dev
 gke:
   cluster: projects/project-fa319b20-024f-4e49-821/locations/asia-south1/clusters/dev-cluster
+executionConfigs:
+- usages: [RENDER, DEPLOY]
+  serviceAccount: sa-clouddeploy@project-fa319b20-024f-4e49-821.iam.gserviceaccount.com
 ---
 apiVersion: deploy.cloud.google.com/v1
 kind: Target
@@ -21,3 +24,6 @@ metadata:
 requireApproval: true
 gke:
   cluster: projects/project-fa319b20-024f-4e49-821/locations/asia-south1/clusters/prod-cluster
+executionConfigs:
+- usages: [RENDER, DEPLOY]
+  serviceAccount: sa-clouddeploy@project-fa319b20-024f-4e49-821.iam.gserviceaccount.com
